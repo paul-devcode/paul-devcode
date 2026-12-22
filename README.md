@@ -36,12 +36,18 @@ App accesible para personas con problemas leves de memoria: seres queridos, recu
 
 Web con carta dinámica y reservas validadas en el servidor. Proyecto final de DAW.
 
+### [App de tareas](https://github.com/paul-devcode/tareas-app)
+
+**Código público** · Node.js, Express, SQLite, JavaScript
+
+Gestor de tareas con API propia, validación en el servidor y filtros.
+
 ## Tecnologías
 
 | Área | Herramientas |
 |---|---|
 | Apps | Flutter, Dart |
-| Web | PHP, JavaScript, HTML, CSS |
-| Datos | MySQL |
+| Web | PHP, JavaScript, Node.js, HTML, CSS |
+| Datos | MySQL, SQLite |
 | En formación | Python, pandas, scikit-learn, spaCy |
 | Trabajo diario | Git, GitHub, VS Code |
