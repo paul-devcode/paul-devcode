@@ -42,6 +42,6 @@ Web con carta dinámica y reservas validadas en el servidor. Proyecto final de D
 |---|---|
 | Apps | Flutter, Dart |
 | Web | PHP, JavaScript, HTML, CSS |
-| Datos | MySQL, SQL |
+| Datos | MySQL |
 | En formación | Python, pandas, scikit-learn, spaCy |
 | Trabajo diario | Git, GitHub, VS Code |
