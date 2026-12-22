@@ -1,6 +1,6 @@
 ![Apps, software e IA aplicada](cabecera.svg)
 
-**Analista funcional y desarrollador.** Combino experiencia en soporte, implantación y consultoría técnica de software con el desarrollo de apps propias. Curso una especialización en Inteligencia Artificial y Big Data.
+**Desarrollo de apps y web.** Creo mis propias apps, desde la idea hasta su publicación en la tienda. Ahora me especializo en Inteligencia Artificial y Big Data.
 
 [![Google Play](https://img.shields.io/badge/NaturHabits-Google_Play-1f6f5c?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.naturama.naturhabits)
 [![Web](https://img.shields.io/badge/Web-Naturama_Life-1f6f5c?style=for-the-badge)](https://naturamalife.es)
